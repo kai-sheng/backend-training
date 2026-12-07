@@ -17,15 +17,17 @@
 
 ## 怎麼開啟
 
-用 Visual Studio 開啟根目錄的 `BackendTraining.slnx`，所有範例會依週次和天數排好，專案名稱就是第幾週第幾天，例如 `Week01.Day3.GetById`。
+用 VS Code 的「檔案 → 開啟資料夾」開啟整個 `backend-training` 資料夾。左邊的檔案總管會看到 `examples`、`tickets` 這些資料夾。
 
-要執行哪一天的範例，就對那個專案按右鍵，選「設定為啟始專案」，再按 F5。
+安裝 C# Dev Kit 之後，左邊下方還會多一個 Solution Explorer，裡面的範例依週次和天數排好，專案名稱就是第幾週第幾天，例如 `Week01.Day3.GetById`。
+
+每個範例資料夾裡的 README 都寫了怎麼執行。
 
 ## 每天怎麼用
 
 1. 打開當天的範例專案（例如 `Week01.Day3.GetById`，資料夾是 `examples/week01/day3-get-by-id/`），照裡面 README 的問題做：先猜、再執行、再改改看。
 2. 有看不懂的地方問 AI 家教，直到能用自己的話解釋範例的每一行。
-3. 打開當天的作業（例如 `tickets/week01/day3.md`，在方案裡的 `week01-homework` 資料夾也找得到），在你自己的專案裡完成它。
+3. 打開當天的作業（例如 `tickets/week01/day3.md`），在你自己的專案裡完成它。
 4. 照驗收項目一項一項測，全部通過才算完成。
 
 ## 作業的四個難度
@@ -49,8 +51,7 @@
 
 ## 需要安裝的工具
 
-- Visual Studio Community（安裝時勾選「ASP.NET 與網頁程式開發」）
-- .NET 10 SDK（通常會跟著 Visual Studio 一起安裝）
+第一次使用前，照 [`setup/mac.md`](setup/mac.md) 把環境裝好。第 1 週需要 VS Code、.NET SDK 和兩個擴充套件；第 2 週開始前再裝 Docker 和 SQL Server。
 
 ## 第 1 週
 

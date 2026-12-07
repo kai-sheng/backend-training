@@ -4,14 +4,13 @@
 
 ## 需要安裝的工具
 
-- SQL Server（Developer 版或 Express 版，都是免費的）
-- SQL Server Management Studio（SSMS），用來連線和執行 SQL
+照 [`setup/mac.md`](../../setup/mac.md) 的「第 2 週之前」那一段，裝好 Docker、SQL Server 和 VS Code 的 SQL Server 擴充套件，並確認連得上。
 
 ## 怎麼執行
 
-1. 打開 SSMS，連線到你電腦上的 SQL Server。
-2. 用 SSMS 開啟當天的 `.sql` 檔。
-3. 不要一次全部執行。用滑鼠選取一段，按 F5 只執行選取的部分，看結果，再選下一段。
+1. 確認 SQL Server 的容器有在執行（每次重開機之後要執行 `docker start sqlserver`）。
+2. 用 VS Code 開啟當天的 `.sql` 檔，第一次執行時選擇你建立的連線。
+3. 不要一次全部執行。用滑鼠選取一段，按 `Cmd + Shift + E` 只執行選取的部分，看結果，再選下一段。
 
 範例要照天數的順序執行，後面的檔案會用到前面建立的東西。想重來的時候，重新執行 `day1-create-tables.sql`，它會把 `LibraryDb` 整個刪掉重建，然後再依序執行到你要的那一天。
 

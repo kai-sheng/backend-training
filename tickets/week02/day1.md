@@ -7,7 +7,7 @@
 
 ## 簡單（必做）
 
-1. 安裝 SQL Server 和 SSMS，連線成功。
+1. 照教材的 [`setup/mac.md`](../../setup/mac.md) 裝好 Docker、SQL Server 和 VS Code 的 SQL Server 擴充套件，連線成功。
 2. 建立資料庫 `EcommerceDb`。
 3. 建立兩張資料表。名稱和欄位請照下面的規定，之後的作業和假資料都會用到。
 

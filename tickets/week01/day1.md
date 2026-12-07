@@ -7,7 +7,7 @@
 
 ## 簡單（必做）
 
-1. 用 Visual Studio 建立新專案，範本選「ASP.NET Core 空白」，專案名稱 `EcommerceApi`。
+1. 建立你自己的專案。在你想放專案的資料夾開啟終端機，輸入 `dotnet new web -n EcommerceApi`，然後用 VS Code 開啟產生的 `EcommerceApi` 資料夾。產生的 `Program.cs` 裡已經有一行 `app.MapGet("/", ...)`，可以把它改掉。
 2. 新增 `GET /products`，回傳一筆你自己決定的商品。名稱、分類、價格要先放在變數裡，再組成回傳的資料。
 
 ```json
