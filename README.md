@@ -10,6 +10,7 @@
 | --- | --- |
 | `examples/` | 範例程式。題目是「書籍管理」，每天一個可以直接執行的專案 |
 | `tickets/` | 每天的作業。題目是「電商商品」，分簡單、普通、困難、挑戰四個難度 |
+| `bugs/` | bug 單：有問題的程式和錯誤回報，你要找出原因並修好 |
 | `tutor/` | AI 家教的設定指令、PR 說明範本 |
 
 範例和作業故意用不同的題目。範例讓你看懂做法，作業要你自己把做法搬到另一個題目上。
@@ -61,3 +62,16 @@
 | 4 | [day4-filter](examples/week01/day4-filter/) | [篩選、搜尋、排序](tickets/week01/day4.md) |
 | 5 | [day5-post-validation](examples/week01/day5-post-validation/) | [新增商品與驗證](tickets/week01/day5.md) |
 | 6 | [day6-put-delete](examples/week01/day6-put-delete/) | [修改、刪除、整理、上傳 GitHub](tickets/week01/day6.md) |
+
+## 第 2 週
+
+這週不寫 C#，全部在 SQL Server 裡做。先看 [第 2 週範例的說明](examples/week02/README.md)。
+
+| 天 | 範例 | 作業 |
+| --- | --- | --- |
+| 1 | [day1-create-tables.sql](examples/week02/day1-create-tables.sql) | [建立電商資料庫](tickets/week02/day1.md) |
+| 2 | [day2-crud.sql](examples/week02/day2-crud.sql) | [查詢、新增、修改、刪除](tickets/week02/day2.md) |
+| 3 | [day3-join.sql](examples/week02/day3-join.sql) | [外鍵與 JOIN](tickets/week02/day3.md) |
+| 4 | [day4-group-by.sql](examples/week02/day4-group-by.sql) | [統計與報表](tickets/week02/day4.md) |
+| 5 | [day5-alter-and-index.sql](examples/week02/day5-alter-and-index.sql) | [假資料、結構變更、索引](tickets/week02/day5.md) |
+| 6 | [day6-common-mistakes.sql](examples/week02/day6-common-mistakes.sql) | [修 bug 與安全習慣](tickets/week02/day6.md) |

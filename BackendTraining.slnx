@@ -15,4 +15,27 @@
     <File Path="tickets/week01/day5.md" />
     <File Path="tickets/week01/day6.md" />
   </Folder>
+  <Folder Name="/week02/">
+    <File Path="examples/week02/README.md" />
+    <File Path="examples/week02/day1-create-tables.sql" />
+    <File Path="examples/week02/day2-crud.sql" />
+    <File Path="examples/week02/day3-join.sql" />
+    <File Path="examples/week02/day4-group-by.sql" />
+    <File Path="examples/week02/day5-alter-and-index.sql" />
+    <File Path="examples/week02/day6-common-mistakes.sql" />
+  </Folder>
+  <Folder Name="/week02-homework/">
+    <File Path="tickets/week02/day1.md" />
+    <File Path="tickets/week02/day2.md" />
+    <File Path="tickets/week02/day3.md" />
+    <File Path="tickets/week02/day4.md" />
+    <File Path="tickets/week02/day5.md" />
+    <File Path="tickets/week02/day6.md" />
+    <File Path="tickets/week02/data/seed-products.sql" />
+    <File Path="bugs/week02/bug1.md" />
+    <File Path="bugs/week02/bug2.md" />
+    <File Path="bugs/week02/bug3.md" />
+    <File Path="bugs/week02/bug4.md" />
+    <File Path="bugs/week02/bug5.md" />
+  </Folder>
 </Solution>
