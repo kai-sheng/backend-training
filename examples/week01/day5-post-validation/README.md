@@ -2,7 +2,7 @@
 
 ## 怎麼執行
 
-用 Visual Studio 開啟這個資料夾裡的 `BooksApi.csproj`，按 F5。
+用 Visual Studio 開啟 repo 根目錄的 `BackendTraining.slnx`，在方案總管對 `Week01.Day5.PostValidation` 按右鍵，選「設定為啟始專案」，再按 F5。
 或是在這個資料夾開終端機，輸入 `dotnet run`。
 
 程式會在 http://localhost:5080 啟動。打開 `requests.http`，點每個請求上方的「Send Request」就能發送。

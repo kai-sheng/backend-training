@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/week01/">
+    <Project Path="examples/week01/day1-hello-api/Week01.Day1.HelloApi.csproj" />
+    <Project Path="examples/week01/day2-class-and-list/Week01.Day2.ClassAndList.csproj" />
+    <Project Path="examples/week01/day3-get-by-id/Week01.Day3.GetById.csproj" />
+    <Project Path="examples/week01/day4-filter/Week01.Day4.Filter.csproj" />
+    <Project Path="examples/week01/day5-post-validation/Week01.Day5.PostValidation.csproj" />
+    <Project Path="examples/week01/day6-put-delete/Week01.Day6.PutDelete.csproj" />
+  </Folder>
+</Solution>
