@@ -1,0 +1,16 @@
+### ---------- 第一步：先不寫程式，直接打對方的 API，看它回什麼 ----------
+
+### 用 ISBN 查一本書
+GET https://openlibrary.org/isbn/9780140328721.json
+
+### 查一本不存在的書：狀態碼是什麼？內容是什麼？
+GET https://openlibrary.org/isbn/0000000000000.json
+
+### ---------- 第二步：透過我們自己的 API ----------
+@host = http://localhost:5080
+
+### 查得到
+GET {{host}}/lookup/9780140328721
+
+### 查不到（應該回 404）
+GET {{host}}/lookup/0000000000000

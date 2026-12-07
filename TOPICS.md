@@ -53,3 +53,6 @@
 | C# 語言專題 | null、class、record、struct | 第 4 週第 3 天；`tickets/csharp/10.md` |
 | C# 語言專題 | 集合 | 第 3 週第 5 天；`tickets/csharp/11.md` |
 | C# 語言專題 | async / await 深入 | 第 3 週第 6 天；`tickets/csharp/12.md` |
+| 串接第三方 | 讀懂 API 文件、驗證方式、頻率限制 | 第 4 週第 5 天；`tickets/integration/01.md` |
+| 串接第三方 | HttpClient、IHttpClientFactory、逾時、降級、重試 | 第 9 週第 6 天；`tickets/integration/02.md` |
+| 串接第三方 | Webhook、簽章驗證、重複通知、金流測試環境、對帳 | 第 11 週第 4 天；`tickets/integration/03.md` |

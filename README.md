@@ -216,6 +216,10 @@
 
 12 個專題，各自排在專案第一次用到那個觀念的那一天，當天的作業裡會有連結。總表在 [`tickets/csharp/README.md`](tickets/csharp/README.md)。
 
+## 整合專題：串接第三方 API
+
+3 個專題：讀懂別人的 API 文件、在程式裡呼叫第三方、webhook 與金流測試環境。總表在 [`tickets/integration/README.md`](tickets/integration/README.md)。
+
 ## 關卡
 
 | 關卡 | 時間 | 內容 |
