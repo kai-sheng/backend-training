@@ -9,7 +9,7 @@
 | 資料夾 | 內容 |
 | --- | --- |
 | `examples/` | 範例程式。題目是「書籍管理」，每天一個可以直接執行的專案 |
-| `tickets/` | 每天的需求單。題目是「電商商品」，這是你要自己寫的作業 |
+| `tickets/` | 每天的作業。題目是「電商商品」，分簡單、普通、困難、挑戰四個難度 |
 | `tutor/` | AI 家教的設定指令、PR 說明範本 |
 
 範例和作業故意用不同的題目。範例讓你看懂做法，作業要你自己把做法搬到另一個題目上。
@@ -24,8 +24,19 @@
 
 1. 打開當天的範例專案（例如 `Week01.Day3.GetById`，資料夾是 `examples/week01/day3-get-by-id/`），照裡面 README 的問題做：先猜、再執行、再改改看。
 2. 有看不懂的地方問 AI 家教，直到能用自己的話解釋範例的每一行。
-3. 打開當天的需求單（例如 `tickets/week01/day3.md`），在你自己的 repo 裡完成它。
-4. 照需求單的驗收標準一項一項測，全部通過才算完成。
+3. 打開當天的作業（例如 `tickets/week01/day3.md`，在方案裡的 `week01-homework` 資料夾也找得到），在你自己的專案裡完成它。
+4. 照驗收項目一項一項測，全部通過才算完成。
+
+## 作業的四個難度
+
+| 難度 | 規則 |
+| --- | --- |
+| 簡單 | 必做。把範例的做法搬到電商商品上 |
+| 普通 | 必做。同一個觀念的變化和延伸。簡單和普通都完成，當天才算過關 |
+| 困難 | 時間夠就要做。需要把幾個觀念組合起來，或是處理更多例外情況 |
+| 挑戰 | 選做。會用到還沒教的東西，需要自己查資料，AI 家教只能給方向 |
+
+後面幾天的作業只會用到前面簡單和普通的成果。困難和挑戰沒做完不會卡住進度，可以留到週末補。
 5. 收工前寫三行筆記：今天學了什麼、哪裡卡住、怎麼解決的。
 
 ## 規則
@@ -42,11 +53,11 @@
 
 ## 第 1 週
 
-| 天 | 範例 | 需求單 |
+| 天 | 範例 | 作業 |
 | --- | --- | --- |
-| 1 | [day1-hello-api](examples/week01/day1-hello-api/) | [建立專案，回傳一筆商品](tickets/week01/day1.md) |
+| 1 | [day1-hello-api](examples/week01/day1-hello-api/) | [建立專案與第一批 API](tickets/week01/day1.md) |
 | 2 | [day2-class-and-list](examples/week01/day2-class-and-list/) | [Product 類別與商品清單](tickets/week01/day2.md) |
-| 3 | [day3-get-by-id](examples/week01/day3-get-by-id/) | [查詢單筆商品](tickets/week01/day3.md) |
-| 4 | [day4-filter](examples/week01/day4-filter/) | [依分類和價格篩選](tickets/week01/day4.md) |
+| 3 | [day3-get-by-id](examples/week01/day3-get-by-id/) | [查詢單筆商品與條件判斷](tickets/week01/day3.md) |
+| 4 | [day4-filter](examples/week01/day4-filter/) | [篩選、搜尋、排序](tickets/week01/day4.md) |
 | 5 | [day5-post-validation](examples/week01/day5-post-validation/) | [新增商品與驗證](tickets/week01/day5.md) |
 | 6 | [day6-put-delete](examples/week01/day6-put-delete/) | [修改、刪除、整理、上傳 GitHub](tickets/week01/day6.md) |

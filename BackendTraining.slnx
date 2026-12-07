@@ -7,4 +7,12 @@
     <Project Path="examples/week01/day5-post-validation/Week01.Day5.PostValidation.csproj" />
     <Project Path="examples/week01/day6-put-delete/Week01.Day6.PutDelete.csproj" />
   </Folder>
+  <Folder Name="/week01-homework/">
+    <File Path="tickets/week01/day1.md" />
+    <File Path="tickets/week01/day2.md" />
+    <File Path="tickets/week01/day3.md" />
+    <File Path="tickets/week01/day4.md" />
+    <File Path="tickets/week01/day5.md" />
+    <File Path="tickets/week01/day6.md" />
+  </Folder>
 </Solution>
