@@ -158,4 +158,20 @@
     <File Path="gates/gate2.md" />
     <File Path="gates/gate3.md" />
   </Folder>
+  <Folder Name="/csharp-basics/">
+    <Project Path="examples/csharp-basics/CSharpBasics.csproj" />
+    <File Path="tickets/csharp/README.md" />
+    <File Path="tickets/csharp/01.md" />
+    <File Path="tickets/csharp/02.md" />
+    <File Path="tickets/csharp/03.md" />
+    <File Path="tickets/csharp/04.md" />
+    <File Path="tickets/csharp/05.md" />
+    <File Path="tickets/csharp/06.md" />
+    <File Path="tickets/csharp/07.md" />
+    <File Path="tickets/csharp/08.md" />
+    <File Path="tickets/csharp/09.md" />
+    <File Path="tickets/csharp/10.md" />
+    <File Path="tickets/csharp/11.md" />
+    <File Path="tickets/csharp/12.md" />
+  </Folder>
 </Solution>

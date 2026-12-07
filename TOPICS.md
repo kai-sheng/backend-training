@@ -41,3 +41,15 @@
 | 維運 | 部署、CI | 第 11 週第 3–4 天 |
 | 安全 | 密碼雜湊、機密管理 | 第 5 週第 2、6 天 |
 | 安全 | 越權存取（IDOR） | 第 6 週第 3 天 |
+| C# 語言專題 | 一般方法與靜態方法 | 第 1 週第 6 天；`tickets/csharp/01.md` |
+| C# 語言專題 | 修飾詞與封裝 | 第 3 週第 1 天；`tickets/csharp/02.md` |
+| C# 語言專題 | 參數傳遞：ref、out、params | 第 1 週第 5 天；`tickets/csharp/03.md` |
+| C# 語言專題 | 擴充方法 | 第 4 週第 2 天；`tickets/csharp/04.md` |
+| C# 語言專題 | 把方法當參數：委派、Func、Action、lambda | 第 4 週第 1 天；`tickets/csharp/05.md` |
+| C# 語言專題 | 事件 | 第 8 週第 2 天；`tickets/csharp/06.md` |
+| C# 語言專題 | 繼承、virtual、override、abstract、sealed | 第 9 週第 2 天；`tickets/csharp/07.md` |
+| C# 語言專題 | 泛型 | 第 6 週第 4 天；`tickets/csharp/08.md` |
+| C# 語言專題 | 例外處理與 using | 第 9 週第 3 天；`tickets/csharp/09.md` |
+| C# 語言專題 | null、class、record、struct | 第 4 週第 3 天；`tickets/csharp/10.md` |
+| C# 語言專題 | 集合 | 第 3 週第 5 天；`tickets/csharp/11.md` |
+| C# 語言專題 | async / await 深入 | 第 3 週第 6 天；`tickets/csharp/12.md` |

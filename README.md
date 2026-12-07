@@ -212,6 +212,10 @@
 | 5 | [模擬面試](tickets/week12/day5.md) |
 | 6 | [開始投遞](tickets/week12/day6.md) |
 
+## C# 語言專題
+
+12 個專題，各自排在專案第一次用到那個觀念的那一天，當天的作業裡會有連結。總表在 [`tickets/csharp/README.md`](tickets/csharp/README.md)。
+
 ## 關卡
 
 | 關卡 | 時間 | 內容 |
