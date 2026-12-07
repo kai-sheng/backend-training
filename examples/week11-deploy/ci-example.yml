@@ -1,0 +1,27 @@
+# 放到你自己 repo 的 .github/workflows/ci.yml
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      # 把 repo 的程式碼抓下來
+      - uses: actions/checkout@v4
+
+      # 安裝 .NET
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      # 編譯。有任何編譯錯誤，這一步就會失敗
+      - name: Build
+        run: dotnet build LibraryApi/Week11.Deploy.csproj
+
+      # 執行所有測試。有任何一個測試失敗，PR 上就會顯示紅色的叉
+      - name: Test
+        run: dotnet test LibraryApi.Tests/Week11.Deploy.Tests.csproj

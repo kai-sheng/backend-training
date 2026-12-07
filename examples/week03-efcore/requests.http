@@ -1,0 +1,13 @@
+@host = http://localhost:5080
+
+### 所有書籍
+GET {{host}}/books
+
+### 篩選
+GET {{host}}/books?genreId=1&maxPrice=600
+
+### 單筆
+GET {{host}}/books/1
+
+### 類別和各自的書籍數量
+GET {{host}}/genres

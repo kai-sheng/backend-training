@@ -38,4 +38,124 @@
     <File Path="bugs/week02/bug4.md" />
     <File Path="bugs/week02/bug5.md" />
   </Folder>
+  <Folder Name="/week03/">
+    <Project Path="examples/week03-efcore/Week03.EfCore.csproj" />
+  </Folder>
+  <Folder Name="/week04/">
+    <Project Path="examples/week04-controllers/Week04.Controllers.csproj" />
+  </Folder>
+  <Folder Name="/week05-06/">
+    <Project Path="examples/week05-06-auth/Week05to06.Auth.csproj" />
+  </Folder>
+  <Folder Name="/week07-08/">
+    <Project Path="examples/week07-08-loans/Week07to08.Loans.csproj" />
+  </Folder>
+  <Folder Name="/week09-10/">
+    <Project Path="examples/week09-10-layered/LibraryApi/Week09to10.Layered.csproj" />
+    <Project Path="examples/week09-10-layered/LibraryApi.Tests/Week09to10.Layered.Tests.csproj" />
+  </Folder>
+  <Folder Name="/week11/">
+    <Project Path="examples/week11-deploy/LibraryApi/Week11.Deploy.csproj" />
+    <Project Path="examples/week11-deploy/LibraryApi.Tests/Week11.Deploy.Tests.csproj" />
+  </Folder>
+  <Folder Name="/week03-homework/">
+    <File Path="tickets/week03/day1.md" />
+    <File Path="tickets/week03/day2.md" />
+    <File Path="tickets/week03/day3.md" />
+    <File Path="tickets/week03/day4.md" />
+    <File Path="tickets/week03/day5.md" />
+    <File Path="tickets/week03/day6.md" />
+    <File Path="bugs/week03/bug1.md" />
+    <File Path="bugs/week03/bug2.md" />
+    <File Path="bugs/week03/bug3.md" />
+  </Folder>
+  <Folder Name="/week04-homework/">
+    <File Path="tickets/week04/day1.md" />
+    <File Path="tickets/week04/day2.md" />
+    <File Path="tickets/week04/day3.md" />
+    <File Path="tickets/week04/day4.md" />
+    <File Path="tickets/week04/day5.md" />
+    <File Path="tickets/week04/day6.md" />
+    <File Path="bugs/week04/bug1.md" />
+  </Folder>
+  <Folder Name="/week05-homework/">
+    <File Path="tickets/week05/day1.md" />
+    <File Path="tickets/week05/day2.md" />
+    <File Path="tickets/week05/day3.md" />
+    <File Path="tickets/week05/day4.md" />
+    <File Path="tickets/week05/day5.md" />
+    <File Path="tickets/week05/day6.md" />
+    <File Path="bugs/week05/bug1.md" />
+    <File Path="bugs/week05/bug2.md" />
+    <File Path="bugs/week05/bug3.md" />
+  </Folder>
+  <Folder Name="/week06-homework/">
+    <File Path="tickets/week06/day1.md" />
+    <File Path="tickets/week06/day2.md" />
+    <File Path="tickets/week06/day3.md" />
+    <File Path="tickets/week06/day4.md" />
+    <File Path="tickets/week06/day5.md" />
+    <File Path="tickets/week06/day6.md" />
+    <File Path="bugs/week06/bug1.md" />
+  </Folder>
+  <Folder Name="/week07-homework/">
+    <File Path="tickets/week07/day1.md" />
+    <File Path="tickets/week07/day2.md" />
+    <File Path="tickets/week07/day3.md" />
+    <File Path="tickets/week07/day4.md" />
+    <File Path="tickets/week07/day5.md" />
+    <File Path="tickets/week07/day6.md" />
+    <File Path="bugs/week07/bug1.md" />
+    <File Path="bugs/week07/bug2.md" />
+    <File Path="bugs/week07/bug3.md" />
+  </Folder>
+  <Folder Name="/week08-homework/">
+    <File Path="tickets/week08/day1.md" />
+    <File Path="tickets/week08/day2.md" />
+    <File Path="tickets/week08/day3.md" />
+    <File Path="tickets/week08/day4.md" />
+    <File Path="tickets/week08/day5.md" />
+    <File Path="tickets/week08/day6.md" />
+    <File Path="bugs/week08/bug1.md" />
+  </Folder>
+  <Folder Name="/week09-homework/">
+    <File Path="tickets/week09/day1.md" />
+    <File Path="tickets/week09/day2.md" />
+    <File Path="tickets/week09/day3.md" />
+    <File Path="tickets/week09/day4.md" />
+    <File Path="tickets/week09/day5.md" />
+    <File Path="tickets/week09/day6.md" />
+    <File Path="bugs/week09/bug1.md" />
+    <File Path="bugs/week09/bug2.md" />
+  </Folder>
+  <Folder Name="/week10-homework/">
+    <File Path="tickets/week10/day1.md" />
+    <File Path="tickets/week10/day2.md" />
+    <File Path="tickets/week10/day3.md" />
+    <File Path="tickets/week10/day4.md" />
+    <File Path="tickets/week10/day5.md" />
+    <File Path="tickets/week10/day6.md" />
+    <File Path="bugs/week10/bug1.md" />
+  </Folder>
+  <Folder Name="/week11-homework/">
+    <File Path="tickets/week11/day1.md" />
+    <File Path="tickets/week11/day2.md" />
+    <File Path="tickets/week11/day3.md" />
+    <File Path="tickets/week11/day4.md" />
+    <File Path="tickets/week11/day5.md" />
+    <File Path="tickets/week11/day6.md" />
+  </Folder>
+  <Folder Name="/week12-homework/">
+    <File Path="tickets/week12/day1.md" />
+    <File Path="tickets/week12/day2.md" />
+    <File Path="tickets/week12/day3.md" />
+    <File Path="tickets/week12/day4.md" />
+    <File Path="tickets/week12/day5.md" />
+    <File Path="tickets/week12/day6.md" />
+  </Folder>
+  <Folder Name="/gates/">
+    <File Path="gates/gate1.md" />
+    <File Path="gates/gate2.md" />
+    <File Path="gates/gate3.md" />
+  </Folder>
 </Solution>

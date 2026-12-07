@@ -1,0 +1,33 @@
+using LibraryApi.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace LibraryApi.Data;
+
+// DbContext 是程式和資料庫之間的橋樑。
+// 每一個 DbSet 對應一張資料表，對它做的查詢會被 EF Core 轉成 SQL。
+public class LibraryDbContext : DbContext
+{
+    public LibraryDbContext(DbContextOptions<LibraryDbContext> options) : base(options)
+    {
+    }
+
+    public DbSet<Book> Books => Set<Book>();
+    public DbSet<Genre> Genres => Set<Genre>();
+
+    // 在這裡補充資料表的細節：欄位長度、型別、索引。
+    // 第 2 週你是手寫 CREATE TABLE，現在由這些設定產生。
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        modelBuilder.Entity<Book>(entity =>
+        {
+            entity.Property(b => b.Title).HasMaxLength(100);
+            entity.Property(b => b.Price).HasColumnType("decimal(10,2)");
+        });
+
+        modelBuilder.Entity<Genre>(entity =>
+        {
+            entity.Property(g => g.Name).HasMaxLength(50);
+            entity.HasIndex(g => g.Name).IsUnique();
+        });
+    }
+}

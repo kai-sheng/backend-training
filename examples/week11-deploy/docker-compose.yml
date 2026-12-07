@@ -1,0 +1,35 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      # ${DB_PASSWORD} 會從同一個資料夾的 .env 檔讀取。.env 不可以 commit。
+      MSSQL_SA_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "1433:1433"
+    volumes:
+      - library-data:/var/opt/mssql
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  api:
+    build: .
+    depends_on:
+      - db
+      - redis
+    environment:
+      # 兩個底線代表設定檔裡的階層：ConnectionStrings__Default 就是 ConnectionStrings:Default。
+      # 環境變數會蓋過 appsettings.json 裡的值，所以密碼不用寫在程式碼裡。
+      ConnectionStrings__Default: "Server=db,1433;Database=LibraryApiDb;User Id=sa;Password=${DB_PASSWORD};TrustServerCertificate=True"
+      Jwt__Key: ${JWT_KEY}
+      # 主機名稱 redis 就是上面那個服務的名字。
+      Redis__Connection: "redis:6379"
+    ports:
+      - "8080:8080"
+
+volumes:
+  library-data:

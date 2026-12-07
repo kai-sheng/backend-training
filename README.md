@@ -12,6 +12,7 @@
 | `tickets/` | 每天的作業。題目是「電商商品」，分簡單、普通、困難、挑戰四個難度 |
 | `bugs/` | bug 單：有問題的程式和錯誤回報，你要找出原因並修好 |
 | `tutor/` | AI 家教的設定指令、PR 說明範本 |
+| `TOPICS.md` | 主題對照表：DI、middleware、鎖、快取這些主題各在哪一天學 |
 
 範例和作業故意用不同的題目。範例讓你看懂做法，作業要你自己把做法搬到另一個題目上。
 
@@ -76,3 +77,145 @@
 | 4 | [day4-group-by.sql](examples/week02/day4-group-by.sql) | [統計與報表](tickets/week02/day4.md) |
 | 5 | [day5-alter-and-index.sql](examples/week02/day5-alter-and-index.sql) | [假資料、結構變更、索引](tickets/week02/day5.md) |
 | 6 | [day6-common-mistakes.sql](examples/week02/day6-common-mistakes.sql) | [修 bug 與安全習慣](tickets/week02/day6.md) |
+
+## 第 3 週之後
+
+從第 3 週開始，範例是每一到兩週一個完整的專案。每個範例的 README 有一張「每天看哪裡」的表，告訴你當天要讀哪些檔案、做哪些實驗。
+
+執行第 3 週之後的範例前，照各範例 README 的「第一次執行之前」設定資料庫。
+
+### 第 3 週：API 接上資料庫（EF Core）
+
+範例：[`examples/week03-efcore`](examples/week03-efcore/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [API 連上資料庫](tickets/week03/day1.md) |
+| 2 | [用 migration 管理資料庫結構](tickets/week03/day2.md) |
+| 3 | [查詢改用 EF Core](tickets/week03/day3.md) |
+| 4 | [新增、修改、刪除寫入資料庫](tickets/week03/day4.md) |
+| 5 | [分類與關聯](tickets/week03/day5.md) |
+| 6 | [修 bug 與整理](tickets/week03/day6.md) |
+
+### 第 4 週：搜尋分頁、Controller（v0.2）
+
+範例：[`examples/week04-controllers`](examples/week04-controllers/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [搜尋與排序](tickets/week04/day1.md) |
+| 2 | [分頁](tickets/week04/day2.md) |
+| 3 | [DTO 與統一的回應格式](tickets/week04/day3.md) |
+| 4 | [變更單：改寫成 Controller（上）](tickets/week04/day4.md) |
+| 5 | [變更單：改寫成 Controller（下）](tickets/week04/day5.md) |
+| 6 | [關卡 1 與 v0.2](tickets/week04/day6.md) |
+
+### 第 5 週：會員註冊與登入
+
+範例：[`examples/week05-06-auth`](examples/week05-06-auth/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [會員註冊](tickets/week05/day1.md) |
+| 2 | [密碼雜湊](tickets/week05/day2.md) |
+| 3 | [登入與 JWT](tickets/week05/day3.md) |
+| 4 | [需要登入才能使用的 API](tickets/week05/day4.md) |
+| 5 | [變更單與登入安全](tickets/week05/day5.md) |
+| 6 | [修 bug 與機密管理](tickets/week05/day6.md) |
+
+### 第 6 週：角色與權限（v0.3）
+
+範例：[`examples/week05-06-auth`](examples/week05-06-auth/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [角色](tickets/week06/day1.md) |
+| 2 | [管理員才能做的事](tickets/week06/day2.md) |
+| 3 | [只能操作自己的資料](tickets/week06/day3.md) |
+| 4 | [會員管理](tickets/week06/day4.md) |
+| 5 | [變更單：上下架](tickets/week06/day5.md) |
+| 6 | [v0.3 整理](tickets/week06/day6.md) |
+
+### 第 7 週：訂單設計與下單
+
+範例：[`examples/week07-08-loans`](examples/week07-08-loans/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [訂單的資料表設計](tickets/week07/day1.md) |
+| 2 | [訂單實體與價格快照](tickets/week07/day2.md) |
+| 3 | [下單](tickets/week07/day3.md) |
+| 4 | [扣庫存與交易](tickets/week07/day4.md) |
+| 5 | [查詢訂單](tickets/week07/day5.md) |
+| 6 | [修 bug](tickets/week07/day6.md) |
+
+### 第 8 週：訂單狀態與取消（v0.4）
+
+範例：[`examples/week07-08-loans`](examples/week07-08-loans/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [訂單狀態與模擬付款](tickets/week08/day1.md) |
+| 2 | [出貨、完成、狀態規則](tickets/week08/day2.md) |
+| 3 | [取消訂單與回補庫存](tickets/week08/day3.md) |
+| 4 | [管理員的訂單列表與報表](tickets/week08/day4.md) |
+| 5 | [變更單：運費](tickets/week08/day5.md) |
+| 6 | [關卡 2 與 v0.4](tickets/week08/day6.md) |
+
+### 第 9 週：分層、錯誤處理、快取、logging
+
+範例：[`examples/week09-10-layered`](examples/week09-10-layered/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [拆出 Service：商品與分類](tickets/week09/day1.md) |
+| 2 | [拆出 Service：訂單](tickets/week09/day2.md) |
+| 3 | [例外與統一的錯誤處理](tickets/week09/day3.md) |
+| 4 | [快取：MemoryCache](tickets/week09/day4.md) |
+| 5 | [Logging](tickets/week09/day5.md) |
+| 6 | [修 bug 與整理](tickets/week09/day6.md) |
+
+### 第 10 週：測試、鎖、冪等（v0.5）
+
+範例：[`examples/week09-10-layered`](examples/week09-10-layered/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [第一個測試](tickets/week10/day1.md) |
+| 2 | [測試訂單狀態規則](tickets/week10/day2.md) |
+| 3 | [測試 Service](tickets/week10/day3.md) |
+| 4 | [資料庫的鎖與超賣](tickets/week10/day4.md) |
+| 5 | [解決超賣：三種鎖法](tickets/week10/day5.md) |
+| 6 | [重送不重複下單，v0.5](tickets/week10/day6.md) |
+
+### 第 11 週：Docker、Redis、部署、CI（v1.0）
+
+範例：[`examples/week11-deploy`](examples/week11-deploy/README.md)
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [Dockerfile](tickets/week11/day1.md) |
+| 2 | [docker compose 與 Redis](tickets/week11/day2.md) |
+| 3 | [部署上線](tickets/week11/day3.md) |
+| 4 | [CI](tickets/week11/day4.md) |
+| 5 | [README 與文件](tickets/week11/day5.md) |
+| 6 | [關卡 3 與 v1.0](tickets/week11/day6.md) |
+
+### 第 12 週：履歷、面試、投遞
+
+| 天 | 作業 |
+| --- | --- |
+| 1 | [履歷](tickets/week12/day1.md) |
+| 2 | [GitHub 與 demo 影片](tickets/week12/day2.md) |
+| 3 | [面試演練：作品](tickets/week12/day3.md) |
+| 4 | [面試演練：基礎](tickets/week12/day4.md) |
+| 5 | [模擬面試](tickets/week12/day5.md) |
+| 6 | [開始投遞](tickets/week12/day6.md) |
+
+## 關卡
+
+| 關卡 | 時間 | 內容 |
+| --- | --- | --- |
+| 1 | 第 4 週第 6 天 | [gate1.md](gates/gate1.md) |
+| 2 | 第 8 週第 6 天 | [gate2.md](gates/gate2.md) |
+| 3 | 第 11 週第 6 天 | [gate3.md](gates/gate3.md) |

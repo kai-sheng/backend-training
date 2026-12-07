@@ -1,0 +1,28 @@
+@host = http://localhost:5080
+
+### 分頁
+GET {{host}}/books?page=1&pageSize=3
+
+### 搜尋 + 排序
+GET {{host}}/books?keyword=入門&sort=price_desc
+
+### 不認得的排序（應該回 400）
+GET {{host}}/books?sort=abc
+
+### 新增（同時有多個錯誤，應該回 400 並列出全部）
+POST {{host}}/books
+Content-Type: application/json
+
+{ "title": "", "genreId": 99, "price": 0, "copies": -1 }
+
+### 新增成功
+POST {{host}}/books
+Content-Type: application/json
+
+{ "title": "環島筆記", "genreId": 4, "price": 360, "copies": 2 }
+
+### 新增類別，名稱重複（應該回 409）
+POST {{host}}/genres
+Content-Type: application/json
+
+{ "name": "小說" }

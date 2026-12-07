@@ -1,0 +1,87 @@
+@host = http://localhost:5080
+
+### 註冊
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{ "email": "member@example.com", "password": "Member12345", "displayName": "小美" }
+
+### 登入（會員）。把回應裡的 token 複製到下面的 @memberToken
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{ "email": "member@example.com", "password": "Member12345" }
+
+### 登入（館員，範例資料內建的帳號）。把 token 複製到 @librarianToken
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{ "email": "librarian@example.com", "password": "Librarian123" }
+
+###
+@memberToken = 貼上會員的 token
+@librarianToken = 貼上館員的 token
+
+### 我是誰（沒帶 token，應該回 401）
+GET {{host}}/users/me
+
+### 我是誰（帶 token）
+GET {{host}}/users/me
+Authorization: Bearer {{memberToken}}
+
+### 會員看別人的資料（應該回 403）
+GET {{host}}/users/1
+Authorization: Bearer {{memberToken}}
+
+### 會員新增書（應該回 403）
+POST {{host}}/books
+Authorization: Bearer {{memberToken}}
+Content-Type: application/json
+
+{ "title": "會員不能新增", "genreId": 1, "price": 100, "copies": 1 }
+
+### 館員新增書（應該回 201）
+POST {{host}}/books
+Authorization: Bearer {{librarianToken}}
+Content-Type: application/json
+
+{ "title": "館員可以新增", "genreId": 1, "price": 100, "copies": 1 }
+
+### 館員看所有會員
+GET {{host}}/users
+Authorization: Bearer {{librarianToken}}
+
+### ---------- 借閱 ----------
+
+### 會員申請借閱（兩種書）
+POST {{host}}/loans
+Authorization: Bearer {{memberToken}}
+Content-Type: application/json
+
+{ "items": [ { "bookId": 1, "quantity": 1 }, { "bookId": 3, "quantity": 2 } ] }
+
+### 館藏不足（編號 4 的書館藏是 0，應該回 409，而且編號 1 的館藏不會被扣）
+POST {{host}}/loans
+Authorization: Bearer {{memberToken}}
+Content-Type: application/json
+
+{ "items": [ { "bookId": 1, "quantity": 1 }, { "bookId": 4, "quantity": 1 } ] }
+
+### 我的借閱單
+GET {{host}}/loans
+Authorization: Bearer {{memberToken}}
+
+### 館員：取書
+POST {{host}}/loans/1/pickup
+Authorization: Bearer {{librarianToken}}
+
+### 已取書之後想取消（應該回 409）
+POST {{host}}/loans/1/cancel
+Authorization: Bearer {{memberToken}}
+
+### 館員：歸還（館藏會加回去）
+POST {{host}}/loans/1/return
+Authorization: Bearer {{librarianToken}}
+
+### 看看館藏
+GET {{host}}/books/1

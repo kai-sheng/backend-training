@@ -20,3 +20,9 @@ jobs:
             dotnet build "$proj" --nologo
             echo "::endgroup::"
           done
+      - name: Run example tests
+        run: |
+          set -e
+          for proj in $(find examples -name '*.Tests.csproj' | sort); do
+            dotnet test "$proj" --nologo
+          done
