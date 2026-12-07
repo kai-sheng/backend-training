@@ -1,0 +1,10 @@
+@host = http://localhost:5080
+
+### 取得所有書籍
+GET {{host}}/books
+
+### 取得編號 3 的書
+GET {{host}}/books/3
+
+### 取得不存在的書（應該回 404）
+GET {{host}}/books/999

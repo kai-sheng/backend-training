@@ -1,0 +1,22 @@
+name: build-examples
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build every example project
+        run: |
+          set -e
+          for proj in $(find examples -name '*.csproj' | sort); do
+            echo "::group::$proj"
+            dotnet build "$proj" --nologo
+            echo "::endgroup::"
+          done

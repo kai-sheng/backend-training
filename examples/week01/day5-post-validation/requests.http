@@ -1,0 +1,37 @@
+@host = http://localhost:5080
+
+### 所有書籍
+GET {{host}}/books
+
+### 新增一本書（應該回 201）
+POST {{host}}/books
+Content-Type: application/json
+
+{
+  "title": "義大利麵聖經",
+  "genre": "料理",
+  "price": 520,
+  "copies": 4
+}
+
+### 書名空白（應該回 400）
+POST {{host}}/books
+Content-Type: application/json
+
+{
+  "title": "",
+  "genre": "料理",
+  "price": 520,
+  "copies": 4
+}
+
+### 價格是 0（應該回 400）
+POST {{host}}/books
+Content-Type: application/json
+
+{
+  "title": "免費的書",
+  "genre": "其他",
+  "price": 0,
+  "copies": 1
+}

@@ -1,0 +1,4 @@
+@host = http://localhost:5080
+
+### 取得所有書籍
+GET {{host}}/books

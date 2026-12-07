@@ -1,0 +1,16 @@
+@host = http://localhost:5080
+
+### 所有書籍（不帶條件）
+GET {{host}}/books
+
+### 只看小說
+GET {{host}}/books?genre=小說
+
+### 價格 300 到 600 之間
+GET {{host}}/books?minPrice=300&maxPrice=600
+
+### 300 元以下的小說
+GET {{host}}/books?genre=小說&maxPrice=300
+
+### 取得編號 3 的書
+GET {{host}}/books/3

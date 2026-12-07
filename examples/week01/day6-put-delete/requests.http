@@ -1,0 +1,54 @@
+@host = http://localhost:5080
+
+### 所有書籍
+GET {{host}}/books
+
+### 新增一本書
+POST {{host}}/books
+Content-Type: application/json
+
+{
+  "title": "義大利麵聖經",
+  "genre": "料理",
+  "price": 520,
+  "copies": 4
+}
+
+### 修改編號 1 的書（應該回 200）
+PUT {{host}}/books/1
+Content-Type: application/json
+
+{
+  "title": "C# 入門（第二版）",
+  "genre": "程式",
+  "price": 650,
+  "copies": 3
+}
+
+### 修改時價格不合格（應該回 400）
+PUT {{host}}/books/1
+Content-Type: application/json
+
+{
+  "title": "C# 入門（第二版）",
+  "genre": "程式",
+  "price": -1,
+  "copies": 3
+}
+
+### 修改不存在的書（應該回 404）
+PUT {{host}}/books/999
+Content-Type: application/json
+
+{
+  "title": "不存在",
+  "genre": "其他",
+  "price": 100,
+  "copies": 1
+}
+
+### 刪除編號 2 的書（應該回 204）
+DELETE {{host}}/books/2
+
+### 再刪一次（應該回 404）
+DELETE {{host}}/books/2

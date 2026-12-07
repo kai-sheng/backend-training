@@ -1,0 +1,46 @@
+# 後端培訓教材
+
+12 週從零開始，做出一個電商訂單系統的後端 API。
+
+這個 repo 是教材，只用來讀和執行。你自己寫的程式放在另一個 repo：`ecommerce-order-api`。
+
+## 這裡有什麼
+
+| 資料夾 | 內容 |
+| --- | --- |
+| `examples/` | 範例程式。題目是「書籍管理」，每天一個可以直接執行的專案 |
+| `tickets/` | 每天的需求單。題目是「電商商品」，這是你要自己寫的作業 |
+| `tutor/` | AI 家教的設定指令、PR 說明範本 |
+
+範例和作業故意用不同的題目。範例讓你看懂做法，作業要你自己把做法搬到另一個題目上。
+
+## 每天怎麼用
+
+1. 打開當天的範例資料夾（例如 `examples/week01/day3-get-by-id/`），照裡面 README 的問題做：先猜、再執行、再改改看。
+2. 有看不懂的地方問 AI 家教，直到能用自己的話解釋範例的每一行。
+3. 打開當天的需求單（例如 `tickets/week01/day3.md`），在你自己的 repo 裡完成它。
+4. 照需求單的驗收標準一項一項測，全部通過才算完成。
+5. 收工前寫三行筆記：今天學了什麼、哪裡卡住、怎麼解決的。
+
+## 規則
+
+- 程式一律自己打，不要複製貼上。
+- 需求單的程式不能請 AI 代寫。AI 可以講解觀念、帶你讀錯誤訊息、給提示。
+- 卡住超過 30 分鐘就把問題記下來，先問 AI，還是不行再問指導者。
+- 看到紅色的錯誤訊息是正常的。先讀它，裡面通常寫了哪一行、什麼原因。
+
+## 需要安裝的工具
+
+- Visual Studio Community（安裝時勾選「ASP.NET 與網頁程式開發」）
+- .NET 10 SDK（通常會跟著 Visual Studio 一起安裝）
+
+## 第 1 週
+
+| 天 | 範例 | 需求單 |
+| --- | --- | --- |
+| 1 | [day1-hello-api](examples/week01/day1-hello-api/) | [建立專案，回傳一筆商品](tickets/week01/day1.md) |
+| 2 | [day2-class-and-list](examples/week01/day2-class-and-list/) | [Product 類別與商品清單](tickets/week01/day2.md) |
+| 3 | [day3-get-by-id](examples/week01/day3-get-by-id/) | [查詢單筆商品](tickets/week01/day3.md) |
+| 4 | [day4-filter](examples/week01/day4-filter/) | [依分類和價格篩選](tickets/week01/day4.md) |
+| 5 | [day5-post-validation](examples/week01/day5-post-validation/) | [新增商品與驗證](tickets/week01/day5.md) |
+| 6 | [day6-put-delete](examples/week01/day6-put-delete/) | [修改、刪除、整理、上傳 GitHub](tickets/week01/day6.md) |
